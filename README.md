@@ -6,6 +6,8 @@
  
 SOC & Blue Team · Incident Response · AppSec · Zero Trust · Security Automation & AI
 
+🌐 **[feepenna.dev](https://feepenna.dev)** — my technical archive
+
 <br clear="all">
  
 <img src="https://raw.githubusercontent.com/feepenna/feepenna/output/snake.svg" alt="Snake animation" />
@@ -18,13 +20,26 @@ Information Security Intern at a financial institution, on the **Blue Team**: al
 Alongside that, I work on **AppSec** (SAST/DAST on internal applications, plus AI agents that speed up security reviews with human sign-off) and help with the move to **Zero Trust (ZTNA)**.
 
 Background in software development and IT support. I break down how systems are built to understand how they fail.
+
+### Highlights
+
+- Incident triage, investigation and containment with SIEM, EDR and XDR, often within a 24-hour window.
+- AI-assisted threat modeling (STRIDE + MITRE ATT&CK) with human sign-off — application security reviews cut from ~2 days to ~6 hours.
+- Vulnerability-base cleanup (duplicate assets, misapplied patches, false positives) — ~30% fewer active vulnerabilities in a month.
  
 ## What you'll find here
  
 - Security labs
 - Automation scripts
 - Write-ups
+- [**homelab**](https://github.com/feepenna/homelab) — zero-exposure self-hosting stack (Docker · GHCR · Watchtower · Cloudflare Tunnel)
+- The full archive at [feepenna.dev](https://feepenna.dev)
   
+## Certifications
+
+**In preparation:** CompTIA Security+ · Microsoft AZ-400 · IBM Security Analyst  
+**Completed:** Google SecOps Foundation · Cisco Junior Cybersecurity Analyst · Cloud Security workshop (Survivor Games, 1 CPE)
+
 ## Tech Stack
  
 <div align="left">
