@@ -4,7 +4,7 @@
 
 ### Information Security | SOC & Blue Team | Incident Response | AppSec (SAST/DAST) | Zero Trust | Defender XDR · Sentinel · CrowdStrike
  
-🔵 SOC & Blue Team · 🚨 Incident Response · 🛡️ AppSec · 🔐 Zero Trust · 🤖 Security Automation & AI
+SOC & Blue Team · Incident Response · AppSec · Zero Trust · Security Automation & AI
 
 <br clear="all">
  
