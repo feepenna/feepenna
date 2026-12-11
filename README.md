@@ -2,7 +2,7 @@
  
 <img src="assets/trace/trace_loop.svg" align="right" width="60" alt="TRACE-07, pixel-art F1 driver mascot" title="TRACE-07">
 
-### Information Security | SOC & Blue Team | Incident Response | AppSec (SAST/DAST) | Zero Trust | Defender XDR · Sentinel · CrowdStrike
+### Information Security | AI Engineering | Azure | SOC & Incident Response | AppSec | Zero Trust
  
 SOC & Blue Team · Incident Response · AppSec · Zero Trust · Security Automation & AI
 
