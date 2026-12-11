@@ -2,7 +2,7 @@
  
 <img src="assets/trace/trace_loop.svg" align="right" width="60" alt="TRACE-07, pixel-art F1 driver mascot" title="TRACE-07">
 
-### Information Security | AI Engineering | Azure | SOC & Incident Response | AppSec | Zero Trust
+### Information Security | SOC & Blue Team | Incident Response | SIEM · EDR · XDR | Vulnerability Management | AppSec (SAST/DAST) | Zero Trust | AI-driven Security Automation
  
 SOC & Blue Team · Incident Response · AppSec · Zero Trust · Security Automation & AI
 
@@ -15,17 +15,17 @@ SOC & Blue Team · Incident Response · AppSec · Zero Trust · Security Automat
  
 ## About
  
-Information Security Intern at a financial institution, on the **Blue Team**: alert triage and investigation with SIEM, EDR and XDR, and **incident response** under tight deadlines.
+Information Security Intern on the **Blue Team** at a financial institution, across **SOC/incident response** and **AppSec**: triage and investigation with SIEM, EDR and XDR, vulnerability management, SAST/DAST and Zero Trust. I use automation and AI to help the team respond faster.
 
-Alongside that, I work on **AppSec** (SAST/DAST on internal applications, plus AI agents that speed up security reviews with human sign-off) and help with the move to **Zero Trust (ZTNA)**.
+On the AppSec side, I run SAST/DAST on internal applications and build AI agents that speed up security reviews, always with human sign-off. I also help with the move to **Zero Trust (ZTNA)**.
 
 Background in software development and IT support. I break down how systems are built to understand how they fail.
 
 ### Highlights
 
-- Incident triage, investigation and containment with SIEM, EDR and XDR, often within a 24-hour window.
-- AI-assisted threat modeling (STRIDE + MITRE ATT&CK) with human sign-off — application security reviews cut from ~2 days to ~6 hours.
-- Vulnerability-base cleanup (duplicate assets, misapplied patches, false positives) — ~30% fewer active vulnerabilities in a month.
+- Incident triage, investigation and containment with SIEM, EDR and XDR: initial triage in ~20–30 min and investigation in ~1.5–2 h on cases I lead; supporting the team on larger incidents.
+- AI-assisted threat modeling (STRIDE + MITRE ATT&CK) with human sign-off: the AI drafts the assessment in ~2 min and I validate it in ~30 min, down from ~2 days.
+- Took part in a vulnerability-base cleanup (duplicate assets, misapplied patches, false positives) that cut active vulnerabilities by ~30% in one month.
  
 ## What you'll find here
  
