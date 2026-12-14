@@ -21,9 +21,11 @@ On the AppSec side, I run SAST/DAST on internal applications and build AI agents
 
 Background in software development and IT support. I break down how systems are built to understand how they fail.
 
+**Languages:** Portuguese (native) · English (B2) · Spanish (intermediate)
+
 ### Highlights
 
-- Incident triage, investigation and containment with SIEM, EDR and XDR: initial triage in ~20–30 min and investigation in ~1.5–2 h on cases I lead; supporting the team on larger incidents.
+- Incident triage, investigation and containment with SIEM, EDR, XDR and KQL queries, including Windows endpoint and Active Directory events: initial triage in ~20–30 min and investigation in ~1.5–2 h on cases I lead; supporting the team on larger incidents.
 - AI-assisted threat modeling (STRIDE + MITRE ATT&CK) with human sign-off: the AI drafts the assessment in ~2 min and I validate it in ~30 min, down from ~2 days.
 - Took part in a vulnerability-base cleanup (duplicate assets, misapplied patches, false positives) that cut active vulnerabilities by ~30% in one month.
  
