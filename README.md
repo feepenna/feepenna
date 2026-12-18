@@ -2,9 +2,9 @@
  
 <img src="assets/trace/trace_loop.svg" align="right" width="60" alt="TRACE-07, pixel-art F1 driver mascot" title="TRACE-07">
 
-### Information Security | SOC & Blue Team | Incident Response | SIEM · EDR · XDR | Vulnerability Management | IAM · DLP | GRC (ISO 27001 · NIST · LGPD) | AppSec (SAST/DAST) | Zero Trust | AI-driven Security Automation
+### Information Security | SOC & Blue Team | Incident Response | Vulnerability Management | IAM · GRC | AppSec · DevSecOps | Zero Trust | AI Engineering
  
-SOC & Blue Team · Incident Response · AppSec · Zero Trust · Security Automation & AI
+SOC & Blue Team · Incident Response · AppSec · DevSecOps · Zero Trust · AI Engineering
 
 🌐 **[feepenna.dev](https://feepenna.dev)** — my technical archive
 
@@ -15,7 +15,7 @@ SOC & Blue Team · Incident Response · AppSec · Zero Trust · Security Automat
  
 ## About
  
-Information Security Intern on the **Blue Team** at a financial institution, across **SOC/incident response**, **AppSec** and **security governance**: triage and investigation with SIEM, EDR and XDR, vulnerability management, SAST/DAST, Zero Trust, identity and access management (IAM/PAM) and DLP. I use automation and AI to help the team respond faster.
+Information Security Intern on the **Blue Team** at a financial institution, across **SOC/incident response**, **AppSec** and **security governance**: triage and investigation with SIEM, EDR and XDR, vulnerability management, SAST/DAST, Zero Trust, identity and access management (IAM/PAM) and DLP. I apply AI engineering (agents, orchestration and integrations with other teams) and automation to help the team respond faster.
 
 On the AppSec side, I run SAST/DAST on internal applications and build AI agents that speed up security reviews, always with human sign-off. I also help with the move to **Zero Trust (ZTNA)**.
 
