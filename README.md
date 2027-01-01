@@ -2,9 +2,9 @@
  
 <img src="assets/trace/trace_loop.svg" align="right" width="60" alt="TRACE-07, pixel-art F1 driver mascot" title="TRACE-07">
 
-### Information Security | SOC & Blue Team | Incident Response | Vulnerability Management | IAM · GRC | AppSec · DevSecOps | Zero Trust | AI Engineering
+### Information Security | SOC & Blue Team | Incident Response | IAM · GRC | AppSec · DevSecOps | AI Engineering
  
-SOC & Blue Team · Incident Response · AppSec · DevSecOps · Zero Trust · AI Engineering
+SOC & Blue Team · Incident Response · AppSec · DevSecOps · AI Engineering
 
 🌐 **[feepenna.dev](https://feepenna.dev)** — my technical archive
 
